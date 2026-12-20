@@ -283,6 +283,8 @@ connect or disconnect a motor while 12 V is on.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-pi-lomar-miniature-observatory/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=pi-lomar-miniature-observatory)
 - [Bill of Material (PDF)](docs/Pi-lomar%203D%20Printed%20Miniature%20Observatory%20with%20Raspberry%20Pi%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Pi-lomar%203D%20Printed%20Miniature%20Observatory%20with%20Raspberry%20Pi%20-%20Build%20Guide.pdf)
 
