@@ -1,0 +1,6 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Pi-lomar-3D-Printed-Working-Miniature-Observatory-/ by MattHh (Matt Hh, Short-bus on GitHub).
+Covers the article text, the attached STL and PDF files and the author photos.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Code: https://github.com/Short-bus/pilomar @ df60a73d44b24ad3944f541ead750af348743187 - GNU General Public License v3.0 (source/upstream/github/LICENSE), incl. the Gerber sets, the
+Pilomar manual and the wiring guide. Fonts in source/upstream/github/fonts/Asap: SIL Open Font License 1.1.
