@@ -1,0 +1,795 @@
+{
+ "kind": "github",
+ "repo": "Short-bus/pilomar",
+ "commit": "df60a73d44b24ad3944f541ead750af348743187",
+ "url": "https://github.com/Short-bus/pilomar/tree/df60a73d44b24ad3944f541ead750af348743187",
+ "mirror_dir": "source/upstream/github",
+ "license": "GPL-3.0 (LICENSE file at commit; GitHub API license gpl-3.0)",
+ "files": [
+  {
+   "path": "2025-04-updates.txt",
+   "mode": "100644",
+   "bytes": 8253,
+   "git_blob_sha": "773ba692a1c2b0eda1ef733042174ac077a81b9c",
+   "sha256": "f4e7b730389c1063ed5a595902576f7e3f3be7d2a301949b48c2bea5029911a9"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 35149,
+   "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 615,
+   "git_blob_sha": "98ceece428b12b8fdd0c8222af2383306e1d2f13",
+   "sha256": "e49f85b82cbde4a9f40b9804132f7e6523cc492b8b085ea387e13147dbf63ba4"
+  },
+  {
+   "path": "circuitpython/README.TXT",
+   "mode": "100644",
+   "bytes": 686,
+   "git_blob_sha": "3735a6f60440f7479166e7ec22601fdd6f806c25",
+   "sha256": "f6066c409f2e4a81b3a9bd6a2d1fa17c7464fe5579d5729c851634d542e6f0ce"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/README.txt",
+   "mode": "100644",
+   "bytes": 1623,
+   "git_blob_sha": "23be147f4bb27af65bdc6080265b261a24920270",
+   "sha256": "56832cf1b0bf75f3d00feaf35c4c570d59c53bf8bd1083c2ce9012b0a5e4cb08"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/as5600.py",
+   "mode": "100644",
+   "bytes": 22981,
+   "git_blob_sha": "b9899aef627605540a0b875a1b92f0b83ca520fa",
+   "sha256": "77c9e40d8b2e9a3da25f8d58a7c3badf6503fef56a317fb260b664df9ab503b0"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/code.py",
+   "mode": "100644",
+   "bytes": 46107,
+   "git_blob_sha": "39f326ae0773d1421122d3592d9746f4b21cd9a7",
+   "sha256": "b1641da4b8bce6b0eff9676805c08e16e4604ed3b5c55c57dd58595b19d89030"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/erase.py",
+   "mode": "100644",
+   "bytes": 341,
+   "git_blob_sha": "c34d00ff31e50c8c6541d2368a3faf60c5bc2b12",
+   "sha256": "7e761ce91df7e42d91b33bf50b3ba79a71677138f6daa684ba6d7e74b774d83c"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/README.txt",
+   "mode": "100644",
+   "bytes": 606,
+   "git_blob_sha": "0263fefd4d50a90e5c2195bf7ced1f4db7f49dd5",
+   "sha256": "21423f076766a88b2ea8d64dd08b2977a8a98a554f76176e92de3d5092f4a1cd"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_bus_device/__init__.py",
+   "mode": "100644",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_bus_device/i2c_device.mpy",
+   "mode": "100644",
+   "bytes": 1173,
+   "git_blob_sha": "28328453aaa4f241d3f286eaa4381925b6ae3109",
+   "sha256": "d0aed23ff561e7c8e014bc56aaf9e173d6698e120eef812ce3ea56d77fe264c1"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_bus_device/spi_device.mpy",
+   "mode": "100644",
+   "bytes": 849,
+   "git_blob_sha": "fb75a0b31a55a70e2fb87944955baca53376eb26",
+   "sha256": "2234e56df7539e49547200e8a76b23a4039399bd2f12f258e038fd802d26ff4a"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_lis3dh.mpy",
+   "mode": "100644",
+   "bytes": 3273,
+   "git_blob_sha": "19794cae97f0f1b79504b57cdf3a55b007d71b6a",
+   "sha256": "4dc2468c6e467d098378046b339be250b3720a99a66194f144df901b8642cb0e"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/__init__.py",
+   "mode": "100644",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/i2c_bcd_alarm.mpy",
+   "mode": "100644",
+   "bytes": 1761,
+   "git_blob_sha": "ebcafa4d04d84891d9cc2f68d4910b55bb5105c0",
+   "sha256": "7a89ca0f7ee039b3252940888059bc8f70fc2f016f4208363cefdef60cf3f95e"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/i2c_bcd_datetime.mpy",
+   "mode": "100644",
+   "bytes": 1141,
+   "git_blob_sha": "fe83789fcc6dc765a5418f583958510aa83ab4c5",
+   "sha256": "9cd3cf95ee7632f5527eb4f832bd574bf013ff2d011227c05a085d297a27ad9d"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/i2c_bit.mpy",
+   "mode": "100644",
+   "bytes": 801,
+   "git_blob_sha": "346a6b456d8a3c550ee28490a4c0100397b9347f",
+   "sha256": "9741ec78626271ec0ff76d4d683c462be2661bfa2647cba8ca60802f9f30a092"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/i2c_bits.mpy",
+   "mode": "100644",
+   "bytes": 1053,
+   "git_blob_sha": "f7807b339979234f5ea80543641e7bba73849a24",
+   "sha256": "0e7d24c3c973d3af12a245026f37a5183517aba4c07cb520a081d4cdbe1d3855"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/i2c_struct.mpy",
+   "mode": "100644",
+   "bytes": 1040,
+   "git_blob_sha": "88f6a9fdbc67fc6e478b69b84a4251c27e523b57",
+   "sha256": "37213694e8d755a52d8e8bdff11a4fc821d38b1001040948a50bd07a4de42a62"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/lib/adafruit_register/i2c_struct_array.mpy",
+   "mode": "100644",
+   "bytes": 1008,
+   "git_blob_sha": "a9cdbcdc42acadbff35843d6682e8a8f3025d727",
+   "sha256": "2a5a8fd5bff6a595ef3c77e500d836c547c182cee02fa6919bac9a819730a886"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/README.txt",
+   "mode": "100644",
+   "bytes": 60,
+   "git_blob_sha": "3e3871346c391788d4ff00c59a4a550d055d1432",
+   "sha256": "493a8ffb79e16512b12840167e18db7b8356259c9f1c4d822a5d41b401d25309"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/devices.py",
+   "mode": "100644",
+   "bytes": 28511,
+   "git_blob_sha": "bb5e746ac3bd01cb9e1c1f13f76466ae4b8cfcc2",
+   "sha256": "a3a185a26e49cd481f2d2d502d64474766ea6805d9485903c13b9f6c8b921e08"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/enum.py",
+   "mode": "100644",
+   "bytes": 1876,
+   "git_blob_sha": "3bf826538f83569b5597e584dd0c3bddea424006",
+   "sha256": "fcf794347fdf28c188e812f246b81bd3ba0508412f79451a9e0a1c6c3f3a7c1d"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/helpers.py",
+   "mode": "100644",
+   "bytes": 41233,
+   "git_blob_sha": "1c220eae12d31d6741525664044bb0178929a8e1",
+   "sha256": "5b836001dfc806c2865e5f237b67c5f80e1f57c4705c543ca45301cf798cf4bd"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/steppermotor.py",
+   "mode": "100644",
+   "bytes": 76413,
+   "git_blob_sha": "10238ac275b26261142543f2b3095d3451d235b4",
+   "sha256": "dbe014a7388bfe790948cd65fa839f2f72a32ea10b53db94c61abff44d9284ed"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/trajectory.py",
+   "mode": "100644",
+   "bytes": 8774,
+   "git_blob_sha": "7e5c604d0a3f2b82d1b6dd7b75fdcd4d3e315355",
+   "sha256": "ccd08eb612e045055cffa06bf0a058ff7139d030925fd14223ac757c7e54d884"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/pilomar/uarthost.py",
+   "mode": "100644",
+   "bytes": 12813,
+   "git_blob_sha": "b2c5fb5259b4b89f8e505eab3c3790739144d9ff",
+   "sha256": "68644ee35124a21d48dd12edb3afdddf2ae59aabe89839b2514a6c13be04404e"
+  },
+  {
+   "path": "circuitpython/pico2_tmc2209/tmc2209.py",
+   "mode": "100644",
+   "bytes": 107494,
+   "git_blob_sha": "efdfe6e27556e94f36210413d34de55a8314e2f2",
+   "sha256": "fdea72767b39ae28bcda3139c11d27b634b8880908ef0cd3ab3c4a3f83e979c4"
+  },
+  {
+   "path": "circuitpython/tiny2040/README.txt",
+   "mode": "100644",
+   "bytes": 285,
+   "git_blob_sha": "9092e201e8e295a83aa03a41a3f4afab090bf0c1",
+   "sha256": "8e63d95bfb6f097b415780696d009cfa9aafd45249d7a51ebf5bbb47cad46ed7"
+  },
+  {
+   "path": "circuitpython/tiny2040/code.py",
+   "mode": "100644",
+   "bytes": 117572,
+   "git_blob_sha": "678d11adcaf7332ae8cc26c7e7a9e5cbc6d895d9",
+   "sha256": "d688fdddbe0bcd94ae9e0df2f6e1185ddc52ee44b0af63380a5f627fc460c7a3"
+  },
+  {
+   "path": "circuitpython/tiny2350/README.txt",
+   "mode": "100644",
+   "bytes": 286,
+   "git_blob_sha": "b75440b504b28341e5ad94b40b37ddbe03588233",
+   "sha256": "76656bc0b709f8c2956d159d5e87fdf867e41be4a0d0a71e54f90c149a802f9e"
+  },
+  {
+   "path": "circuitpython/tiny2350/code.py",
+   "mode": "100644",
+   "bytes": 120975,
+   "git_blob_sha": "6ae2bf5d04d6f70ac41ea26adb867a2f6ef8ed62",
+   "sha256": "dcffc01d0fd191f8928c9d7aa5d5d0a4b9ad7e45d031a6f3efc225755951555d"
+  },
+  {
+   "path": "data/README.TXT",
+   "mode": "100644",
+   "bytes": 1050,
+   "git_blob_sha": "402f1951008bcdfbbe07ee5d7520f8061ebda037",
+   "sha256": "7bbe789aa93dad1bdc41c7ccea3d80ac573fae5dbfa17e5e27a04ec3e405d36e"
+  },
+  {
+   "path": "data/constellationship.fab",
+   "mode": "100644",
+   "bytes": 8852,
+   "git_blob_sha": "f32765f55e1c4ee16dcc96204e5cba7c718d1355",
+   "sha256": "92441ca09d71320ec29709af6e51ff6b76f090e7576f1d0e8b25a3fe5626707c"
+  },
+  {
+   "path": "data/de421.bsp",
+   "mode": "100644",
+   "bytes": 16788480,
+   "git_blob_sha": "ed5b5830e54bbc09cf3ba4ade3c729a279029f06",
+   "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc"
+  },
+  {
+   "path": "data/messierobjects.json",
+   "mode": "100644",
+   "bytes": 124722,
+   "git_blob_sha": "bbd198b0de3e952d6875620b737a7575027b9236",
+   "sha256": "e9036d53548243ca167df1cfc7a83df49860a9e92eea61f151d872e6dc6ad177"
+  },
+  {
+   "path": "data/meteors.json",
+   "mode": "100644",
+   "bytes": 7255,
+   "git_blob_sha": "92a1799844fef3692f5609b2878052a6bec05c59",
+   "sha256": "7c64c93d6d10b6a76dd19f37a14496b9b7b9ec169ea168720cc6cf0c014ca890"
+  },
+  {
+   "path": "data/ngc.json",
+   "mode": "100644",
+   "bytes": 5196752,
+   "git_blob_sha": "6b418dd08fa7cb330a2c2f1dd439d8ef6d0dd10f",
+   "sha256": "c9997ee48fefd56e30d94a089a670275024ce6e59beead5cfab1e51b86282b8a"
+  },
+  {
+   "path": "data/pilomar_icon.jpg",
+   "mode": "100644",
+   "bytes": 81846,
+   "git_blob_sha": "4b248e2cd88fd5324a4537f8181679a06238a033",
+   "sha256": "848b7d5460d61d8d5cba8d42e245ddf4fe0603de8b0c348c6d1a6cc49ccc9df8"
+  },
+  {
+   "path": "data/starnames.json",
+   "mode": "100644",
+   "bytes": 30443,
+   "git_blob_sha": "7bf9002bdb8da5f7fd9cc969e65c968abf1ec68e",
+   "sha256": "1828df5cabba91cf96c6ed68b6e3af0f713ea9a39b2bd8a1f539c705f3016d61"
+  },
+  {
+   "path": "docs/Pilomar manual 2026-04-01.pdf",
+   "mode": "100644",
+   "bytes": 10822702,
+   "git_blob_sha": "5e2075ef687cdac49f01be04d76b85083d7ef9ca",
+   "sha256": "a230e0cd84a7cfb28c44d1c5a8bcca39c4068f1517fe0ca28e558b289c0f8757"
+  },
+  {
+   "path": "docs/README.TXT",
+   "mode": "100644",
+   "bytes": 60,
+   "git_blob_sha": "19f2b11e13326d3d1b54363133379b2144e329a0",
+   "sha256": "ccef7a8a86b1e455e9453feb191494db83fd07b6eff71619a488b906ff03ecf5"
+  },
+  {
+   "path": "docs/WiringGuide 2024-11-29.pdf",
+   "mode": "100644",
+   "bytes": 1402676,
+   "git_blob_sha": "7c3a42f53af1de9421982c5ff568b28ed1eab76a",
+   "sha256": "b16b66cafc020ee7f67e4fa88a61da26e44a948582d89d422bc4a2a411950b1c"
+  },
+  {
+   "path": "fonts/Asap/Asap-Bold.ttf",
+   "mode": "100644",
+   "bytes": 63356,
+   "git_blob_sha": "52a14e546d1cbb6b955f72de15028e0e06145854",
+   "sha256": "3aaeb16fdfd07b85d3d5a839020a85b6b4d502ba56648035ae307ba3c1e8a8b5"
+  },
+  {
+   "path": "fonts/Asap/Asap-BoldItalic.ttf",
+   "mode": "100644",
+   "bytes": 66080,
+   "git_blob_sha": "df290231315c2179246bd4c2bdf407afdd394264",
+   "sha256": "96bbaf937bde3561e4feb492df3f6531813a6c464642794c8d34489c1aa81fc5"
+  },
+  {
+   "path": "fonts/Asap/Asap-Italic.ttf",
+   "mode": "100644",
+   "bytes": 66192,
+   "git_blob_sha": "b07a0bc03fc2ff5a29076a85b3c75a2f2fd5c57d",
+   "sha256": "8986aae7d873a52c990c22edff46b102256c888ebdb7ff9fce6dc9c18fdb3ffc"
+  },
+  {
+   "path": "fonts/Asap/Asap-Medium.ttf",
+   "mode": "100644",
+   "bytes": 62776,
+   "git_blob_sha": "81ef310c30362ea10327507706da39b04ffcbfd0",
+   "sha256": "e5427b8df1b0cbf085c9c4f52395e4e8ad520c84cc7e1da66a067f1cfc18a3c4"
+  },
+  {
+   "path": "fonts/Asap/Asap-MediumItalic.ttf",
+   "mode": "100644",
+   "bytes": 66228,
+   "git_blob_sha": "6f8d9060683f59233fa8ff5c40d1a58b9945b6fb",
+   "sha256": "63db5868aadefcc36f9ff739319016683bca0e9be67c357450eb5ac005a56d63"
+  },
+  {
+   "path": "fonts/Asap/Asap-Regular.ttf",
+   "mode": "100644",
+   "bytes": 62780,
+   "git_blob_sha": "af001969f17dde1105091afc5e7f2e5c40688de9",
+   "sha256": "31cd35b8cc027587d18f2a6eb33d8504c882f57886ca4d1c02f5ed0a7ac8c487"
+  },
+  {
+   "path": "fonts/Asap/Asap-SemiBold.ttf",
+   "mode": "100644",
+   "bytes": 63140,
+   "git_blob_sha": "5328f3f689b09e5c546ee0959a951b34f44624c1",
+   "sha256": "d2ec6f6753ce45895b41132d8289187674bf561763e14281daabf994a76438ab"
+  },
+  {
+   "path": "fonts/Asap/Asap-SemiBoldItalic.ttf",
+   "mode": "100644",
+   "bytes": 66240,
+   "git_blob_sha": "6415ef2bee6a709cbea33f78e29b8358bb766e40",
+   "sha256": "89ebc1f79bbda991bf512eeda6e1a320d273e86839fcc02f0a6d3ee0064174ea"
+  },
+  {
+   "path": "fonts/Asap/OFL.txt",
+   "mode": "100644",
+   "bytes": 4461,
+   "git_blob_sha": "ad56d30d910d54590fa9418faec3c371cafbb0c8",
+   "sha256": "118dc860a5166031c7f4f69160ee50e062cc35f1091b36ba6b033a0f08f0a5e8"
+  },
+  {
+   "path": "fonts/Asap/README.TXT",
+   "mode": "100644",
+   "bytes": 64,
+   "git_blob_sha": "50c4c747cda76fa8cd5586fa1378b0c6355e2ce1",
+   "sha256": "614e71b476a781082fa4c5442c9d8d7545f595c12a87c199cc28e7fe04e95fc7"
+  },
+  {
+   "path": "fonts/README.TXT",
+   "mode": "100644",
+   "bytes": 59,
+   "git_blob_sha": "d324f9df958b9f7d533bffcc0d7ee0abd51efb92",
+   "sha256": "c784c89826f42fc26e7cf0e3e409987e5576476cf4e64f7afb9dc355f896c2bf"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Drill_NPTH_Through.DRL",
+   "mode": "100644",
+   "bytes": 330,
+   "git_blob_sha": "1370c75315cb8d861e604946bbdabf588982417b",
+   "sha256": "f3072c7c0a7f533b64ab4b90797531c474104079a82ba00e4b54fe3bb4acf214"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Drill_PTH_Through.DRL",
+   "mode": "100644",
+   "bytes": 2787,
+   "git_blob_sha": "837f7b5d1eb9fed2a215afaed078ac3cf8afcd1e",
+   "sha256": "48a68f2aded1f57532be08baaafa382d04a1afe58639d6eb2c8ca7543e14822e"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Drill_PTH_Through_Via.DRL",
+   "mode": "100644",
+   "bytes": 281,
+   "git_blob_sha": "01106b553b5c0547801c9e162144b7825b3c8bca",
+   "sha256": "22bc99f4782c2aa557abbc378f30c22fa4a06c0c5ba1400b5834c911798d69a7"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_BoardOutlineLayer.GKO",
+   "mode": "100644",
+   "bytes": 508,
+   "git_blob_sha": "1cfba7d97f05d4b52db526958d138b8a58f1e206",
+   "sha256": "45ee4d8cbe29ae1f76dc1c77c39f13f9c4eb4ec1497473213b16c10b38d880bd"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_BottomLayer.GBL",
+   "mode": "100644",
+   "bytes": 128903,
+   "git_blob_sha": "7ef7301e8105704db558717c2f69804a6f3198f0",
+   "sha256": "73cfdd5c310d588932d1dd174811a02e4c9cab3265f1c7bb4e5b8daf06d3ddcb"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_BottomSolderMaskLayer.GBS",
+   "mode": "100644",
+   "bytes": 4701,
+   "git_blob_sha": "e6ffdad93bf9e012c79c6d35181c0137d9f61a1c",
+   "sha256": "1e42657237f02ca31ca5faf05c1841188288cf169a53e6d7e482e54a2755ccba"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_DocumentLayer.GDL",
+   "mode": "100644",
+   "bytes": 23463,
+   "git_blob_sha": "2e3175bc1f0e4bf9847a040cdb4c0f75f7c9ab50",
+   "sha256": "11eb9573c171a88e4729b3bb3548d4f060296b05521fe9b656840758e0617737"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_TopLayer.GTL",
+   "mode": "100644",
+   "bytes": 23057,
+   "git_blob_sha": "e814975c650fe6c8f0a9827293951929e143d31e",
+   "sha256": "41f846bd976254763945a82102d71059ac47be8b132cb0c20819bb2c639cc0ec"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_TopSilkscreenLayer.GTO",
+   "mode": "100644",
+   "bytes": 173222,
+   "git_blob_sha": "17a20a1bd1ee489081ad6d6ef05b748c0f2d23ea",
+   "sha256": "805a12f12cdce9b6064c30eae4988fb5650362c9157947d55a79fff8a3b08403"
+  },
+  {
+   "path": "gerber/PCB-2023-12-14/Gerber_TopSolderMaskLayer.GTS",
+   "mode": "100644",
+   "bytes": 4698,
+   "git_blob_sha": "c57820fc5b32af2d4b5c215cbe15eda188a89bc5",
+   "sha256": "bf19b3fba2f4f1cff2194d8f9e9fa648eefc958b3267f0d27b97f3f5379b42df"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/PCB GUIDE 2025-12-15.jpg",
+   "mode": "100644",
+   "bytes": 222201,
+   "git_blob_sha": "1b6a1c94200c9de7959c9b482f382f17b9aac5d9",
+   "sha256": "428b1e23a20182ee8a2c03749a9ff42a9dce8f19c97b9472af7922ffd15ff707"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-B_Cu.gbr",
+   "mode": "100644",
+   "bytes": 255975,
+   "git_blob_sha": "37109a7492566fa7892eea09273069256dc92a3d",
+   "sha256": "f3a25a0b201c700e8aac6c31c82ac1d648655ea0d7e4500eb1e151a9e3f7e415"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-B_Mask.gbr",
+   "mode": "100644",
+   "bytes": 9683,
+   "git_blob_sha": "698d64549bebf62d5c271bd194ef2a15d5f1ecee",
+   "sha256": "d86e90496594e2e5fea72c77b63c1487c4fe8697b58f89e9c88726ad5f7d9596"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-B_Paste.gbr",
+   "mode": "100644",
+   "bytes": 474,
+   "git_blob_sha": "f5d2079b60cab9eb4258ce94769668d1fc008e6f",
+   "sha256": "4e964ec334ebfb07f4f1b847b1a5e2fd4b9c7272e90a6904fe1289b04a204897"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-B_Silkscreen.gbr",
+   "mode": "100644",
+   "bytes": 10406,
+   "git_blob_sha": "dde0c2a146c0c518dc4df365cd61fff5e0a5a3dc",
+   "sha256": "0f3b0a25235cc4520e2c61be401fa27716caf230aaa5cb3ec3746ce50f41be2f"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-Edge_Cuts.gbr",
+   "mode": "100644",
+   "bytes": 636,
+   "git_blob_sha": "e8f4b0ce20bf54694044fd940ebc13a32c0ab2a3",
+   "sha256": "5fbd05fa6c0f49ce2c269adfed7674cb0cd68d7e1041b56fa5bfe866fca5663d"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-F_Cu.gbr",
+   "mode": "100644",
+   "bytes": 55828,
+   "git_blob_sha": "ee8f249899bfd6ed011e598c2ae63e821e404e20",
+   "sha256": "fe4c602d62aaedcc50a7e9ca59509e39fb54ee7ff1d97cf20fd4882c3ce8cbfd"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-F_Mask.gbr",
+   "mode": "100644",
+   "bytes": 8196,
+   "git_blob_sha": "96b6bfd5d8e9664238abdecf576d00619be5c3e8",
+   "sha256": "c4ed4875188377ded7dade7ed40f086888c5b7fa0e5ca46828876f9bfa8c73ab"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-F_Paste.gbr",
+   "mode": "100644",
+   "bytes": 1287,
+   "git_blob_sha": "02de7b7f30de7c28b73230baa0dde893d0fd75a8",
+   "sha256": "e151fbcda0dbea4a840f97bb0bc83abbde1aa682edffebd04379677f2d877003"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-F_Silkscreen.gbr",
+   "mode": "100644",
+   "bytes": 324748,
+   "git_blob_sha": "3184d89431b0b0d0b7d9211b54b24d2ca91d1a0e",
+   "sha256": "ba692a72f3e7ffe4fa7a33ff3e088111963abe05bdea25fd140fda15bc25db93"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-NPTH.drl",
+   "mode": "100644",
+   "bytes": 277,
+   "git_blob_sha": "8e338a1a167c688f31e8a9c1a6b7eb17265dafef",
+   "sha256": "554f793ac83949e165d5959af9b2a33044bb827103ba0079baba9550d3216988"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-PTH.drl",
+   "mode": "100644",
+   "bytes": 3699,
+   "git_blob_sha": "c6be01c49a58e3a8a06104ec98284c9a893a86cc",
+   "sha256": "65a2f5c55ddf66a8caf8d812c13b1818d793cbfa9a4b6c7a1c07831aceffb34c"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/Pilomar3_2025_12-job.gbrjob",
+   "mode": "100644",
+   "bytes": 2895,
+   "git_blob_sha": "ceebdd7dfb325aa51919cfa3ee76d046358cc853",
+   "sha256": "d1a9dd7395995efb21474c393db966b39df328404a76d138530d40ca51ae2421"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/README.TXT",
+   "mode": "100644",
+   "bytes": 862,
+   "git_blob_sha": "a9c8c14eb00fb09a787fb2d287353f7b0a89e38f",
+   "sha256": "884f3674ff6173274166742cb7e95e696a066653cc21eaa6e184fd0d42e5556d"
+  },
+  {
+   "path": "gerber/PCB-2025-12-15/report.txt",
+   "mode": "100644",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "gerber/readme.txt",
+   "mode": "100644",
+   "bytes": 1662,
+   "git_blob_sha": "551d00001ea175465012fa7f84f2e6acb084fbc9",
+   "sha256": "2809b81caa9d677659b7280e3c8eaf6264c5eb70ed2bc5650b896acb668c07d7"
+  },
+  {
+   "path": "log/README.TXT",
+   "mode": "100644",
+   "bytes": 65,
+   "git_blob_sha": "06253a99b7ae50aa1d16bd9f4a632441ea4caaee",
+   "sha256": "9c595f03b264c1832134d8eeb6fa5a48aa835b92f32b923e3c0b4ee5b640186f"
+  },
+  {
+   "path": "scripts/README.TXT",
+   "mode": "100644",
+   "bytes": 555,
+   "git_blob_sha": "a1a307c95ec8ff0b04ba2ecd92c336f8c54d09cf",
+   "sha256": "c9e4f8cb06082900955135e486775fec507e0e1cec8fea8242f9eafa931af97b"
+  },
+  {
+   "path": "scripts/astrometry.net",
+   "mode": "100644",
+   "bytes": 218,
+   "git_blob_sha": "35894ced381d039812cde990473f59b879433140",
+   "sha256": "e2c82fc562335551f51886c53e74ee27b8c647d7753ce303d7afc43e864a072a"
+  },
+  {
+   "path": "scripts/buildpilomar",
+   "mode": "100644",
+   "bytes": 11902,
+   "git_blob_sha": "56adf027353f6a32f2b053e7246addfc83b8e5f6",
+   "sha256": "2ebf3dfbc7d2249508dcde334f227b499af80d01593b511a6a3c1f5f3f5e6a32"
+  },
+  {
+   "path": "scripts/buildpilomar_bookworm64",
+   "mode": "100644",
+   "bytes": 3810,
+   "git_blob_sha": "5ceb9352d43c2988dd6696c550e971fdb0dc9a09",
+   "sha256": "b80d70d6110be143e9b851506423b40841616415a2537433613cac388a7ccc51"
+  },
+  {
+   "path": "scripts/buildpilomar_buster32",
+   "mode": "100644",
+   "bytes": 12235,
+   "git_blob_sha": "cfc96b2ccc1a30f7226650f2c7d969051f1455e9",
+   "sha256": "3f5c91772dadda8719264816abf3317dc7cd346647f9ad4e62ba8db8ffe9d869"
+  },
+  {
+   "path": "scripts/buildpilomar_trixie",
+   "mode": "100644",
+   "bytes": 3698,
+   "git_blob_sha": "52f03b5d6ac494ca1f109d531f3e14eccc4aa091",
+   "sha256": "3e7d7d4f3c8297f2e799255ae6f9408a4b2916e144ed7ec4d9b70c0d0bae392f"
+  },
+  {
+   "path": "scripts/zip-pilomar",
+   "mode": "100644",
+   "bytes": 2199,
+   "git_blob_sha": "a19b531a660b8420a824072a693434b253a73248",
+   "sha256": "9f41450a293d8ba6e0a2f36a6cbde6d0a99d45f9995c83a18f87a3ea9a7bd4bd"
+  },
+  {
+   "path": "src/README.TXT",
+   "mode": "100644",
+   "bytes": 59,
+   "git_blob_sha": "f2f6dda19ad3efa9e829e74de45156c1b9feb632",
+   "sha256": "97ac34ef72b6b99a53efefc847d1785758b388af88433f85c4f06fcb6f5ef4c2"
+  },
+  {
+   "path": "src/gpiod_trixie.py",
+   "mode": "100644",
+   "bytes": 4146,
+   "git_blob_sha": "b7f2f9946d0f48b3588a2c79e608ccba72af5079",
+   "sha256": "3beefc94905b56c56e2ce91f199a98b0f5d83e95b8f7d43d80ffc6d8e9a0a82f"
+  },
+  {
+   "path": "src/pilomar",
+   "mode": "100644",
+   "bytes": 20,
+   "git_blob_sha": "e6d6e413ad1b2f028bd23598a4c15373934a0912",
+   "sha256": "39d2bfda1acf57b4db650a2a567925ec23bc823a95b83027b5a4926c5d813eb9"
+  },
+  {
+   "path": "src/pilomar.py",
+   "mode": "100644",
+   "bytes": 1153735,
+   "git_blob_sha": "4062b82174f48c4147eb8728ee407e8da79da242",
+   "sha256": "6353f76c20caf7164e7844ac3770ac64914b6a612372439b123a5f64b0e73272"
+  },
+  {
+   "path": "src/pilomarcamera.py",
+   "mode": "100644",
+   "bytes": 138813,
+   "git_blob_sha": "7fa996347ba0d1db5979a4ca0de2a9bf18e9eb48",
+   "sha256": "18e9cb8f2143c0814be8ee397e0dd28fe0936e21fe156eee7097265cba7ae58a"
+  },
+  {
+   "path": "src/pilomarcelestrak.py",
+   "mode": "100644",
+   "bytes": 10702,
+   "git_blob_sha": "7ca96bdced7cd87822820325489010997fb7b3ba",
+   "sha256": "54424739f36e20ccaa063b699cef64e67b1b2395247a3743688830f86cf1d8c4"
+  },
+  {
+   "path": "src/pilomarcpu.py",
+   "mode": "100644",
+   "bytes": 22913,
+   "git_blob_sha": "e7aa8ea4c274bc2e18a43f4d8b0d47481b5a1cd8",
+   "sha256": "1aa2fe4a2b34f772e82d176199d6b39ccda6d81e56708e1e003c81cc72d64552"
+  },
+  {
+   "path": "src/pilomardialog.py",
+   "mode": "100644",
+   "bytes": 12064,
+   "git_blob_sha": "77e81d774be7288dcca09d457d766ca05b1628e7",
+   "sha256": "ad0d580faacc47439d7e2ea2475b15a41072c0d253439215de2401c6daac13b4"
+  },
+  {
+   "path": "src/pilomardisc.py",
+   "mode": "100644",
+   "bytes": 29311,
+   "git_blob_sha": "85c1308beeee582e4e9a45dbb25c4b55f5b5cf8d",
+   "sha256": "918d5d0d1bd3a6e9128e2ef4a75814edb143a70c2ba950e0f207713aa1e74b9b"
+  },
+  {
+   "path": "src/pilomarfits.py",
+   "mode": "100644",
+   "bytes": 47441,
+   "git_blob_sha": "ec46244287511c0822f936f8bcfae9a5553bfce3",
+   "sha256": "5930f9d166ae53da941a104dd36a51a094c79846b76ed2d56bb97560ea13bf69"
+  },
+  {
+   "path": "src/pilomargpio.py",
+   "mode": "100644",
+   "bytes": 25879,
+   "git_blob_sha": "35625c503bc94467eb066850efbdeab15ca69734",
+   "sha256": "44bbce60c920af19b196173050e136b07d73a3a7a606850da1a689260f85a42b"
+  },
+  {
+   "path": "src/pilomarimage.py",
+   "mode": "100644",
+   "bytes": 284984,
+   "git_blob_sha": "89f7b2c16e849b7857d9992311cbf4b0fa4df225",
+   "sha256": "b47368f2be48269f1c933b5329eb2dffb8213224965f4d94c4bc47c0c094fc6a"
+  },
+  {
+   "path": "src/pilomarlib.py",
+   "mode": "100644",
+   "bytes": 10286,
+   "git_blob_sha": "e7370fa793391c9654710ffb9015f17ca8827ee3",
+   "sha256": "a896e21c15af4adadba5ba1b094424c781391ec810d9dd0d1f11b61e33d190bb"
+  },
+  {
+   "path": "src/pilomarlogfile.py",
+   "mode": "100644",
+   "bytes": 18977,
+   "git_blob_sha": "8ff713f0bfce8372c2cfc6e28cbef349f21aca13",
+   "sha256": "aa9d789a0d602ec5d18537185c94de609a22ccb8d3e6979bf02deeb433f3b1b2"
+  },
+  {
+   "path": "src/pilomarmemory.py",
+   "mode": "100644",
+   "bytes": 6519,
+   "git_blob_sha": "df4926ea0971c14c6bba2057762420020ea1776e",
+   "sha256": "da98d89d54d53b2aa2cfe4c683172a176a1ea62f4a2bead0a1636174f80d3224"
+  },
+  {
+   "path": "src/pilomarmetcheck.py",
+   "mode": "100644",
+   "bytes": 91358,
+   "git_blob_sha": "b4e1813c2d63b32489ccf38d3e7c0348a888c381",
+   "sha256": "dcd831d65deee4795882dc21d4fa78f46037afb252bc800ca622e95360499aa8"
+  },
+  {
+   "path": "src/pilomaroscommand.py",
+   "mode": "100644",
+   "bytes": 9231,
+   "git_blob_sha": "b61f57c9f2167900b33b5ab2addff88a5b7a9b0d",
+   "sha256": "344175a50f46cdf2acfb2fccfb34cd1a3e0f7d9db5d2f0c512a16088d1cf42f4"
+  },
+  {
+   "path": "src/pilomarovation.py",
+   "mode": "100644",
+   "bytes": 42594,
+   "git_blob_sha": "3908f317d50d2613aaf08ab6b015b1a9addbefcf",
+   "sha256": "9099a58d8daf8a626430b1b147898db105667a89899deb78a6f3322dbcb5890a"
+  },
+  {
+   "path": "src/pilomarplatesolve.py",
+   "mode": "100644",
+   "bytes": 49307,
+   "git_blob_sha": "5e1d80954dc9b31f08f5f3fcf81529ce266f9a1c",
+   "sha256": "61dd0b8e5b94c399a224aeb8a42e221c7e1d2a1c21315dcab773bb77bfe045a3"
+  },
+  {
+   "path": "src/pilomartimer.py",
+   "mode": "100644",
+   "bytes": 14544,
+   "git_blob_sha": "abdbadc7f6e48adebad6bd77fef4c7db65ba3c97",
+   "sha256": "30c38fcbe43d253ee4d89547bb04cd29bda280668d3f6638563fa46dad3305f1"
+  },
+  {
+   "path": "src/pilomartrig.py",
+   "mode": "100644",
+   "bytes": 16105,
+   "git_blob_sha": "01f3b6b88032c6eeacdba088ab2a8363607165c4",
+   "sha256": "a10e72c1b15e16823de0b64b77c703251337c402827c542a8c2ac8e1a5ecec48"
+  },
+  {
+   "path": "src/pilomarviewer.py",
+   "mode": "100644",
+   "bytes": 44224,
+   "git_blob_sha": "38cd9234d303c683d361db16e956d2dc825ec560",
+   "sha256": "d687fc0a910f3593a53dd4e0c7d9352f9d6b1a1f15ee996f2c48dd1580788643"
+  },
+  {
+   "path": "src/textcolor.py",
+   "mode": "100644",
+   "bytes": 304586,
+   "git_blob_sha": "8d2e0c70ed16ffb759c9a0f61e07edda52758c66",
+   "sha256": "e0d032b85bd0bc3619defe4dfafe1295243c647c71f69b1b65f303c752e9d289"
+  },
+  {
+   "path": "temp/README.TXT",
+   "mode": "100644",
+   "bytes": 63,
+   "git_blob_sha": "3427260c686a8341668989a9eb2dce32d459d978",
+   "sha256": "1bd01aa2f913cbafb1e265ba16024a0822e9b1480e46b96b05847bcd15d4ffe8"
+  }
+ ],
+ "excluded_from_mirror": []
+}
